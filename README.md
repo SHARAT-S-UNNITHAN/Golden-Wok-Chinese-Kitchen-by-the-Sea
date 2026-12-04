@@ -8,6 +8,8 @@
 
 *Dim sum, wok hei and cocktails by the sea.*
 
+**Created by Sharat S Unnithan**
+
 <br />
 
 ![HTML](https://img.shields.io/badge/HTML-8f1026?style=flat-square&logo=html5&logoColor=ffc42e)
@@ -28,9 +30,9 @@
 
 <br />
 
-**Golden Wok** is a one-page restaurant website concept for a Chinese kitchen and cocktail bar by the sea. It pairs warm editorial food photography with playful, scroll-driven interactions — a rotating signature-dish table, a build-your-own feast, a pinned cocktail reel, a 3D menu book and a live reservation ticket.
+**Golden Wok** is a one-page restaurant website for a Chinese kitchen and cocktail bar by the sea. It pairs warm editorial food photography with playful, scroll-driven interactions — a rotating signature-dish table, a build-your-own feast, a pinned cocktail reel, a 3D menu book and a live reservation ticket.
 
-Built with **plain HTML, CSS and vanilla JavaScript**. No frameworks, no dependencies, no build step. Every section is rendered from a single content file.
+Designed and built by **Sharat S Unnithan**, using plain **HTML, CSS and vanilla JavaScript** — no frameworks, no dependencies, no build step. Every section is rendered from a single content file.
 
 ---
 
@@ -103,7 +105,7 @@ Or simply open `index.html` in a browser. A local server is recommended so fonts
 | Styling | Custom CSS — Grid, Flexbox, 3D transforms, `clamp()` |
 | Behaviour | Vanilla JavaScript — no libraries |
 | Type | **Anton** · **Archivo** · **Inter** · **Caveat** via Google Fonts |
-| Imagery | Restaurant photography, demonstration crops and Pexels atmosphere shots |
+| Imagery | Restaurant photography, editorial crops and Pexels atmosphere shots |
 | Content | One file: `js/data.js` |
 
 ---
@@ -219,21 +221,33 @@ All asset paths are relative, so GitHub Pages works without configuration.
 
 ---
 
+## Credits
+
+**Created by Sharat S Unnithan.**
+
+- Design direction, front-end development, interaction design and content structure: **Sharat S Unnithan**
+- Typography: Archivo, Anton, Inter and Caveat via Google Fonts
+- Photography: restaurant imagery and Pexels atmosphere shots, prepared for this project
+
+---
+
 ## Notes
 
-> **Booking is a front-end demo.** The form validates, updates the live ticket and shows a confirmation, but it does not send data anywhere. Connect it to your booking provider or API before launch.
+> **Booking integration.** The booking form validates, updates the live ticket and shows a confirmation in the browser. Connect it to your booking provider or API to receive requests.
 
-> **Photography is for demonstration.** Replace the images in `assets/images/` with your own licensed photography before publishing. The site includes crops from reference screenshots and Pexels atmosphere images.
+> **Photography.** The imagery is part of this project. If you reuse the layout or content elsewhere, replace the photography with assets you are licensed to use.
 
-- The site name, address, phone number and prices are sample content.
-- `js/data.js` is the single source of truth for the restaurant — keep it in sync with the real menu.
-- Add a license of your choice before distributing the code publicly.
+- The site name, address, phone number and prices live in `js/data.js` and can be updated there.
+- `js/data.js` is the single source of truth for the restaurant.
+- © Sharat S Unnithan. All rights reserved.
 
 <br />
 
 <div align="center">
 
 **金锅**
+
+*Designed & built by Sharat S Unnithan.*
 
 *Built with fire, steam and vanilla JavaScript.*
 

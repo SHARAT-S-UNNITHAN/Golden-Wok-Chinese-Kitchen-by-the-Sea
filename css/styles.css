@@ -1999,6 +1999,8 @@ legend { padding: 0; }
   color: rgba(245, 238, 224, 0.38);
 }
 .footer__bottom a:hover { color: var(--yellow); }
+.footer__credit { color: var(--yellow); font-weight: 600; }
+.footer__credit strong { color: var(--cream); font-weight: 700; }
 
 .toast {
   position: fixed;
